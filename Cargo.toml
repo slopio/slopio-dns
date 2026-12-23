@@ -1,6 +1,6 @@
 [package]
 name = "slopio-dns"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 description = "A DNS client over UDP for the io_uring runtime slopio, with many queries in flight on one socket"
 license = "MIT"
@@ -14,6 +14,6 @@ exclude = [".github/"]
 targets = ["x86_64-unknown-linux-gnu"]
 
 [dependencies]
-slopio = "0.1"
+slopio = "0.2"
 rand = "0.8"
 rustc-hash = "2"

@@ -20,12 +20,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06"
 
 [[package]]
-name = "bumpalo"
-version = "3.20.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "72f5acc6cb2ba439de613abc23857ec3d78374d8ed5ac84e9d11336e87da8649"
-
-[[package]]
 name = "cc"
 version = "1.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -211,37 +205,28 @@ checksum = "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5"
 
 [[package]]
 name = "slopio"
-version = "0.1.0"
+version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "11e7b942e83aa37165cb6d076a0c0992a674bb0164fadf03865c8598f30d415c"
+checksum = "38533bda28dd480116fb757ed8554809fd742bf47cd776915542df12e7281431"
 dependencies = [
  "bitfield-struct",
- "bumpalo",
  "io-uring",
  "libc",
  "libmimalloc-sys",
  "pin-project",
- "rand",
  "rustix",
  "slab",
- "smallvec",
  "socket2",
 ]
 
 [[package]]
 name = "slopio-dns"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "rand",
  "rustc-hash",
  "slopio",
 ]
-
-[[package]]
-name = "smallvec"
-version = "1.16.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f9395f0f0eee849a9b707b2f06bb92a6a422090e2123bb2ef8e87a0e61892a8e"
 
 [[package]]
 name = "socket2"
